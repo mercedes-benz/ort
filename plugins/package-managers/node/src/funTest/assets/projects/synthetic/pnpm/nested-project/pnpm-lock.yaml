@@ -17,14 +17,14 @@ importers:
       web-animations-js:
         specifier: github:web-animations/web-animations-js#2.3.2
         version: https://codeload.github.com/web-animations/web-animations-js/tar.gz/64d83730282fdbce733460d44be52c132d6c04e9
-    optionalDependencies:
-      promise:
-        specifier: ~7.3.1
-        version: 7.3.1
     devDependencies:
       cson:
         specifier: ~4.1.0
         version: 4.1.0
+    optionalDependencies:
+      promise:
+        specifier: ~7.3.1
+        version: 7.3.1
 
 packages:
 
