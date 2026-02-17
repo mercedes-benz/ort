@@ -1,3 +1,10 @@
+GIT
+  remote: https://github.com/elastic/elasticsearch-rails.git
+  revision: df46286dbd86c1ec9371edf727cded94779a2377
+  ref: v7.2.1
+  specs:
+    elasticsearch-rails (7.2.1)
+
 GEM
   remote: https://rubygems.org/
   specs:
@@ -5,9 +12,7 @@ GEM
     mini_portile2 (2.4.0)
     nokogiri (1.10.8)
       mini_portile2 (~> 2.4.0)
-    nokogiri (1.10.8-x64-mingw32)
-      mini_portile2 (~> 2.4.0)
-    rack (2.1.4)
+    rack (2.2.22)
     rspec (3.7.0)
       rspec-core (~> 3.7.0)
       rspec-expectations (~> 3.7.0)
@@ -24,9 +29,10 @@ GEM
 
 PLATFORMS
   ruby
-  x64-mingw32
+  x64-mingw-ucrt
 
 DEPENDENCIES
+  elasticsearch-rails!
   nokogiri
-  rack (~> 2.1)
+  rack (~> 2.2)
   rspec
